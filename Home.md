@@ -15,7 +15,7 @@ For the reference use case, we define a set of "entity types" that are supported
 * bodyPart: codes resolved to SNOMEDCT (used for example in bodySite of a condition resource)
 * condition: codes resolved to SNOMEDCT, ICD10CM
 * immunization: codes resolved to CVX
-* labResult: codes resolved to LOINC
+* [labResult](Entity-Type-‐-Lab-Result)labResult: codes resolved to LOINC
 * medication: codes resolved to RXNORM
 * procedure: codes resolved to SNOMEDCT, ICD10PCS, and CPT (where appropriate)
 * vitalSign: codes resolved to LOINC
