@@ -1,0 +1,1 @@
+Information on the reference Automap handling of laboratory data with examples of different kinds of use cases and how they are handled.
